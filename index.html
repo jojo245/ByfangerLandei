@@ -5,9 +5,25 @@
 <meta name="description" content="Frische Eier aus mobiler Freilandhaltung direkt vom Bauernhof. Unser Eierautomat in Essen-Byfang ist rund um die Uhr geöffnet. Kleinheide 12, 45257 Essen.">
 <link rel="icon" href="grafiken/ByfangerLandei_klein.png">
 <link rel="stylesheet" href="css/style.css">
+<style>
+  #nach-oben {
+    position: fixed;
+    right: max(14px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    z-index: 5;
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    font-size: 23px;
+    border: 2px solid #fcf9ef;
+    box-shadow: 0 3px 12px #14271a38;
+  }
+  #nach-oben[hidden] { display: none; }
+  #nach-oben:focus-visible { outline: 3px solid #ffd362; outline-offset: 2px; }
+</style>
 </head>
 <body>
-<header>
+<header id="oben" tabindex="-1">
 <a href="#start"><img width="165" src="grafiken/ByfangerLandei.png" alt="Byfanger Landei"></a>
 <nav>
 <a href="#aktuelles">Aktuelles</a>
@@ -23,7 +39,7 @@
 <div><small>Byfanger Landei</small>
 <h1>Frische Eier<br>aus <em>Byfang</em></h1>
 <p>Unsere Hühner ziehen mit ihrem Mobilstall über die Wiesen von Essen-Byfang. Ihre Eier bekommt ihr jederzeit in unserem Eierautomaten.</p>
-<a class="pill" href="https://maps.app.goo.gl/b752rr8YbFKySqiT6">Zum Eierautomaten <span>↗</span></a>
+<a class="pill" href="https://maps.app.goo.gl/b752rr8YbFKySqiT6">Zum Eierautomaten <span><svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
 <address>An unserer Hofzufahrt · Kleinheide 12 · 45257 Essen</address>
 </div>
 <div class="photo"><img src="bilder/8.webp" alt="Braune Hennen im hohen Gras auf unserer Weide"><b>24/7<sub>geöffnet</sub></b>
@@ -34,8 +50,8 @@
 <section id="aktuelles"><small>Vom Hof</small>
 <h2>Aktuelles</h2>
 <div class="flyers">
-<button type="button" aria-haspopup="dialog"><img src="flyer/automat.webp" alt="Eierautomat an der Kleinheide 12, rund um die Uhr geöffnet, nur bargeldlose Zahlung">Eierautomat · Flyer vergrößern ⤢</button>
-<button type="button" aria-haspopup="dialog"><img src="flyer/suppe.webp" alt="Küchenfertige Suppenhühner für 10 Euro am Eierautomaten unter Nummer 10 vorbestellen. Gutschein am Hof einlösen am 17.01. von 11 bis 12 oder 15 bis 17 Uhr oder am 18.01. von 16 bis 19 Uhr.">Suppenhühner · Flyer vergrößern ⤢</button>
+<button type="button" aria-haspopup="dialog"><img src="flyer/automat.webp" alt="Eierautomat an der Kleinheide 12, rund um die Uhr geöffnet, nur bargeldlose Zahlung">Eierautomat · Flyer vergrößern <svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M4 20 20 4M4 12v8h8M12 4h8v8"/></svg></button>
+<button type="button" aria-haspopup="dialog"><img src="flyer/suppe.webp" alt="Küchenfertige Suppenhühner für 10 Euro am Eierautomaten unter Nummer 10 vorbestellen. Gutschein am Hof einlösen am 17.01. von 11 bis 12 oder 15 bis 17 Uhr oder am 18.01. von 16 bis 19 Uhr.">Suppenhühner · Flyer vergrößern <svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M4 20 20 4M4 12v8h8M12 4h8v8"/></svg></button>
 </div>
 </section>
 <dialog aria-label="Flyer in Großansicht"><form method="dialog"><button>Schließen ×</button></form><img alt="">
@@ -46,13 +62,13 @@
 <div class="pair cards">
 <article class="automat"><div><small>Essen-Byfang</small>
 <h3>Eierautomat am Hof</h3>Kleinheide 12, 45257 Essen<p>Täglich rund um die Uhr<br><strong>Nur Kartenzahlung</strong></p>
-<a href="https://maps.app.goo.gl/b752rr8YbFKySqiT6">Route zum Automaten ↗</a>
+<a href="https://maps.app.goo.gl/b752rr8YbFKySqiT6">Route zum Automaten <svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 </div>
 <img loading="lazy" src="bilder/eierautomat.jpeg" alt="Unser Eierautomat im Holzhäuschen an der Hofzufahrt in Essen-Byfang">
 </article>
 <article><small>Essen-Burgaltendorf</small>
 <h3>Hofladen Schulte-Oversohl</h3>Kaiserei 2, 45289 Essen<p>Freitag 7–16 Uhr · Samstag 8–13 Uhr<br>Bar- und Kartenzahlung</p>
-<a href="https://maps.app.goo.gl/1WG12EXrARZ2V2au9">Route zum Hofladen ↗</a>
+<a href="https://maps.app.goo.gl/1WG12EXrARZ2V2au9">Route zum Hofladen <svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
 </article>
 </div>
 </section>
@@ -77,7 +93,7 @@
 <img loading="lazy" src="bilder/10.webp" alt="Salat und Möhren im Stall">
 <img loading="lazy" class="henne-links" src="bilder/11.webp" alt="Eine neugierige Henne">
 </div>
-<button aria-label="Zurück">←</button> <button aria-label="Weiter">→</button>
+<button aria-label="Zurück"><svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button> <button aria-label="Weiter"><svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
 </section>
 <section id="fragen"><small>Gut zu wissen</small>
 <h2>FAQ</h2>
@@ -132,6 +148,19 @@
     </details>
   </footer>
 <script src="js/script.js"></script>
+<a id="nach-oben" class="pill" href="#oben" aria-label="Nach oben" title="Nach oben" hidden><svg aria-hidden="true" focusable="false" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-0.13em"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+<script>
+  const kopf = document.getElementById('oben');
+  const nachOben = document.getElementById('nach-oben');
+  new IntersectionObserver(([entry]) => {
+    nachOben.hidden = entry.isIntersecting;
+  }).observe(kopf);
+  nachOben.addEventListener('click', event => {
+    event.preventDefault();
+    kopf.focus({preventScroll: true});
+    window.scrollTo({top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+  });
+</script>
 </body>
 </html>
 
